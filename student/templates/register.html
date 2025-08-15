@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title%}
+register
+{% endblock %}
+
+{% block content %}
+
+<body>
+<form action="" method="POST">
+    {% csrf_token %}
+    <p>username</p>
+    <input type="text" name="username" placeholder=""><br>
+    <p>password</p>
+    <input type="password" name="password" placeholder="Password"><br><br>
+    <button type="submit">Register</button>
+    <p>Already registered?<a href="{% url 'login' %}">Login Here</a></p>
+
+</form>
+
+{% endblock %}

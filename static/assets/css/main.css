@@ -1,0 +1,192 @@
+
+        nav{
+    background-color: #4E342E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+    top: 0;
+}
+nav ul{
+   display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav ul li{
+    margin: 0 20px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+    transition: all 0.3s ease-in-out;
+    border-radius: 40px;
+}
+nav ul li a:hover{
+    background-color: beige;
+    color: blue;
+}
+        button{
+            padding: 8px 2px;
+            background-color: chocolate;
+            border:none;
+            border-radius: 8px;
+            margin-right: 5px;
+        }
+        h1{
+            text-align: center;
+            text-decoration: underline;
+            color: forestgreen;
+        }
+        p{
+            color: darkcyan;
+            font-size: 21px;
+            font-family: SansSerif;
+            font-style: normal;
+            font-weight: bold;
+        }
+        a{
+            color: forestgreen;
+            text-decoration: black;
+            font-size: large;
+            font-style: italic;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            color: black;
+            column-fill: balance;
+            font-style: italic;
+            background: aliceblue;
+
+        }
+        table,th,td {
+
+            border: 2px solid;
+            text-align: center;
+        }
+        .contact-container{
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: flex-start;
+        }
+        .map{
+            flex: 1;
+            min-width: 300px;
+            height: 350px;
+            max-height: 300px;
+            border-radius: 2px solid;
+        }
+        .videos{
+            flex: 1.5;
+            min-width: 300px;
+            display: flex;
+            /*flex-direction: column;*/
+            gap: 15px;
+        }
+        iframe{
+            max-width: 100%;
+        }
+        /*signup styles*/
+form{
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+}
+fieldset{
+    border: none;
+    padding: none;
+}
+h2{
+    font-size: 35px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.form-group{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+label{
+    font-weight: bold;
+    margin: 5px;
+}
+input[type="text"],select{
+    padding: 10px;
+    border: 1px solid blue;
+    border-radius: 6px;
+    font-size: 1em;
+    width:100%;
+}
+.form-inline{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+input[type="submit"]{
+    width: 100%;
+    border: 1px solid blue;
+    border-radius: 6px;
+    padding: 10px;
+    background: red;
+    color: white;
+}
+input[type="submit"]:hover{
+    background-color: black;
+}
+/*gallery styles*/
+ #images{
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     gap: 15px;
+     padding: 20px;
+ }
+ #images img{
+    width: 200px;
+     height: 250px;
+     border-radius: 12px;
+     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+     cursor: pointer;
+ }
+ #images img:hover{
+     transform: scale(1.05);
+     box-shadow: 0 8px 12px rgba(0,0,0,0.2);
+ }
+ /*index styles*/
+ #image{
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+ }
+ #image img{
+     width: 1000px;
+     height: 600px;
+     border-radius: 12px;
+ }
+        /*about us hero image section*/
+        .hero-image {
+            background-image: url("https://cdn.pixabay.com/photo/2020/12/14/17/40/studying-5831644_960_720.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 550px;
+            border-radius: 20px;
+            margin: 20px;
+        }
+        .hero-text{
+            text-align: center;
+            position: relative;
+            top: 50%;
+            font-size: 36px;
+            font-weight: bold;
+            color: black;
+        }
